@@ -7,7 +7,7 @@
 | [三種顏色，九條命](albums/three-colors-nine-lives/README.md) · Three Colors, Nine Lives | 9 | [▶ Flow Music](https://www.flowmusic.app/playlist/0f96fa82-1116-4912-afef-898d8985ce9d) |
 | [三花貓的奇怪研究所](albums/curious-calico-lab/README.md) · The Curious Calico Lab | 9 | [▶ Flow Music](https://www.flowmusic.app/playlist/3f08d6d5-f875-47f7-a4a9-645f91ecb49b) |
 | [家的樣子](albums/shape-of-home/README.md) · The Shape of Home | 10 | [▶ Flow Music](https://www.flowmusic.app/playlist/7d5977e1-d6b9-4ac4-8b09-c1be704dcfb1) |
-| [廚房的樣子](albums/shape-of-a-kitchen/README.md) · The Shape of a Kitchen | 10 | 提示詞完成，連結待補 |
+| [廚房的樣子](albums/shape-of-a-kitchen/README.md) · The Shape of a Kitchen | 10 | [▶ Flow Music](https://www.flowmusic.app/playlist/0038e28a-da7f-452e-8b1c-7ddc2d66da97) |
 
 ## 從哪裡開始
 

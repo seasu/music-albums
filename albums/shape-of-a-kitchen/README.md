@@ -8,7 +8,7 @@
 
 [完整批次指令 · 建立清單、製作與收錄](batch-01-10.txt) · [播放清單與封面設定](playlist.txt) · [上一張《家的樣子》](../shape-of-home/README.md)
 
-**製作進度**　提示詞已整理。Flow Music 播放清單連結待補。
+[▶ 在 Flow Music 聽《廚房的樣子》](https://www.flowmusic.app/playlist/0038e28a-da7f-452e-8b1c-7ddc2d66da97)
 
 | # | 作品 | 曲風 | BPM |
 |---|---|---|---:|
