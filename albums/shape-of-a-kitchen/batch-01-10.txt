@@ -1,0 +1,62 @@
+STEP 1 — CREATE THE PLAYLIST
+
+Create a playlist titled exactly "The Shape of a Kitchen".
+If it already exists in my library, reuse it. Keep it separate from "The Shape of Home".
+
+Description:
+《廚房的樣子》從設計師畫下的第一條水平線開始。霧面黑吸收光線，胡桃木留下溫度，抽屜在最後幾公分輕輕停住。十首純音樂，寫給在廚房裡走動、交談與生活的人。
+
+Cover art:
+Square editorial interior photograph. A long walnut island against matte black cabinetry, pale quartz, one thin line of warm concealed light. Soft side light, generous negative space, no people, text or logos.
+
+STEP 2 — GENERATE TEN SEPARATE TRACKS
+
+For each missing title, create one original instrumental, 3–4 minutes each. Use the bilingual titles exactly as written, without the list numbers. Save ten separate tracks, never a medley.
+
+Design for a kitchen showroom where people talk across a table. Keep the mix warm, clear and soft at low volume. Use distinct melodies, consistent perceived loudness, rounded transients and natural endings. No vocals, humming, speech, literal kitchen noises, piercing treble, heavy bass, dramatic builds or drops.
+
+01. 一條水平線 (A Horizontal Line)
+Minimal Jazz | 82 BPM
+Open with a single sustained D4 on piano. Keep that note level while soft jazz chords move beneath it. Introduce brushed snare and upright bass after eight bars. Let a short rising phrase settle back onto the original note.
+
+02. 霧面黑 (Matte Black)
+Deep Lounge | 96 BPM
+Use a short, rounded electric bass figure, muted kick and low-register Rhodes. Let a velvet synth absorb the ends of the chords. Create mystery through syncopation, keeping the upper register soft and the bass light.
+
+03. 胡桃木的溫度 (Warm Walnut)
+Organic Jazz | 84 BPM
+Fingerpicked nylon guitar traces the grain of the wood. Let upright bass answer every second phrase. Add brushed percussion and a warm piano countermelody halfway through. Keep the human timing and the soft sound of fingertips.
+
+04. 不鏽鋼的反射 (Steel Reflections)
+Nu Jazz | 98 BPM
+Play a crisp three-note electric piano phrase. One beat later, let a soft mallet vibraphone reflect it in reverse. Set the exchange over restrained broken beats and muted bass. Alternate the instruments without sharp metallic accents.
+
+05. 無把手 (Handleless)
+Minimal House | 102 BPM
+Build a seamless groove from a soft four-on-the-floor kick, muted guitar, bass and tiny chord fragments. Pass the melody between instruments so no single lead stands out. Change one detail every eight bars. Keep the pulse steady and discreet.
+
+06. 石英石的紋理 (Veins of Quartz)
+Ambient Jazz | 78 BPM
+Float a winding felt-piano melody over sustained major ninth chords. Let it branch into two delicate lines that occasionally meet on the same note. Add sparse bass and faint brush strokes. Leave enough space to hear the piano decay.
+
+07. 隱藏式燈光 (Hidden Light)
+Downtempo | 88 BPM
+Begin with intimate Rhodes and a soft rim tap. Slowly reveal a warm analog pad beneath the chords, like light appearing under a cabinet. Brighten the harmony without raising the volume. Let the glow recede in the last eight bars.
+
+08. 島嶼與動線 (Islands in Motion)
+Organic House | 104 BPM
+Anchor the track with a mellow bass pattern. Let plucked guitar, soft hand percussion and airy keys take turns circling it. Shift the accents gently every four bars. Make this the most mobile track in the set while keeping the room calm.
+
+09. 緩慢關上的抽屜 (Soft Close)
+Lo-fi Jazz | 80 BPM
+Use a relaxed brushed groove, muted upright bass and soft piano. At the end of each phrase, space the last three notes progressively farther apart and play them more softly. Keep the underlying beat steady. Let the final chord settle almost silently.
+
+10. 留白的美學 (The Beauty of Space)
+Contemporary Lounge | 86 BPM
+Begin with a two-note piano question and a full bar of space. Let nylon guitar answer. Gradually remove layers until only piano and a trace of warm harmony remain. End on a sustained D4, the opening pitch of Track 01, leaving a natural transition back to the opening.
+
+STEP 3 — ADD ALL TEN TRACKS TO THE PLAYLIST
+
+After generation, add all ten completed tracks to "The Shape of a Kitchen" in the exact order 01–10 above. Keep one version of each new title. Preserve existing tracks and all other playlists. Do not delete, overwrite or regenerate any matching track already in this playlist.
+
+Verify that all ten titles appear in order. Return the playlist share link and the ordered track list. If any step is unsupported or incomplete, report exactly which tracks still need to be created or added.
