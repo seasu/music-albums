@@ -21,3 +21,14 @@
 [查看 38 首曲目總表](catalog.csv) · [編輯與版本說明](PROJECT.md)
 
 點專輯名稱看曲序，點歌名讀創作筆記、歌詞和可複製的提示詞。表列時間與 BPM 為製作目標，播放版本以 Flow Music 為準。本站只收錄文件與播放清單連結。
+
+## AI 音樂製作
+
+[製作手冊](skills/google-flow-music/HANDBOOK.md) · [跨工具 Skill](skills/google-flow-music/SKILL.md) · [實驗與版本紀錄](skills/google-flow-music/EVOLUTION.md) · [專案指引](AGENTS.md)
+
+在其他 AI 工具開新對話時，可把這段放入專案指令。工具需要能讀取 GitHub 或掛載本庫。離線使用請同步整個 `skills/google-flow-music/` 資料夾與 PROJECT.md，並附上相關曲目。
+
+```text
+每次音樂工作前請讀 https://raw.githubusercontent.com/seasu/music-albums/main/skills/google-flow-music/SKILL.md
+依該檔載入最新版手冊、演進紀錄與相關曲目，完成創作及自檢。若讀取失敗請說明。交給 Flow Music 的內容只放本次製作指令與歌詞。
+```
